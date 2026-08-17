@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Sora:wght@100..800&display=swap');
+
+body{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin: 0;
+    color: #000000;
+}
+.row{
+    padding: 60px;
+}
+.col{
+    padding: 0 80px;
+}
+.logo img{
+    height: 40px;
+}
+header i{
+    height: 15px;
+    width: 15px;
+    max-width: 15px;
+}
+.btn{
+    padding: 16px 20px;
+    border-radius: 4px;
+    background-color:#000000;
+    border: 1px solid #000000;
+    white-space: nowrap;
+    cursor: pointer;
+    color: #FFFFFF;
+}
+.btn:hover{
+    background-color: transparent;
+    border: 1px solid #000000;
+    color: #000000;
+}
+.btn-dark{
+    background-color: black;
+    color: white;
+}
+.btn-dark:hover{
+    color: black;
+    background-color: white;
+}
+.text-gray{
+    color: #71717A;
+}
+#projects,
+#experience{
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+.card:hover{
+    background-color: #71717A;
+}
+.card:hover p , .date{
+    color: #FFFFFF;
+}
+#reviews.card:hover{
+    background-color: #000000;
+}
+
+.icon-box{
+    color: #000000;
+    background-color: transparent;
+    width: 56px;
+    height: 56px;
+    border: 2px solid black;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.icon-box:hover{
+    color: #FFFFFF;
+    background-color: #000000;
+    border: none;
+}
+
+.bg-dark{
+    background-color: #000000;
+}
+
+.text-white{
+    color: #FFFFFF;
+}
+
+.extra-bold{
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 56px;
+}
+.regular{
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 56px;
+}
+
+.title-2{
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 32px;
+}
+.title-3{
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 40px;
+}
+ h4, .title-4{
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 28px;
+}
+.title-5{
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24px;
+}
+h5{
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 24px;
+}
+h6, .title-6{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+}
+#skills .wrapper{
+    display: flex;
+    flex-wrap:wrap ;
+}
+#skills .skill {
+    padding: 15px;
+    border: 2px solid black;
+    border-radius: 4px;
+    height: 150px;
+    width: 150px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-sizing: border-box;
+    display: flex;
+    gap: 10px;
+    width: 18%;
+}
+#skills .skill:hover{
+    border: 2px solid black;
+    background-color: #000000;
+    color: #FFFFFF;
+}
+#skills i{
+    max-width: 100%;
+    font-size: 40px;
+}
+
+.dark{
+    background-color: #000000;
+    color: #FFFFFF;
+}
+.light{
+    background-color: #27272A;
+    color: #FFFFFF;
+}
+.date{
+    margin-left: auto;
+    white-space: nowrap;
+}
+#reviews .col{
+    padding: 0 15px;
+}
+#reviews .card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#reviews .card{
+    padding: 40px auto;
+    border-radius: 20px;
+    box-shadow:
+    0 8px 16px -6px #18274B14,
+    0 8px 16px -6px #18274B14;
+}
+#reviews .card:hover{
+    background-color: #000000;
+}
+#reviews .card:hover p{
+    color: #FFFFFF;
+}
+#reviews .card:hover .title-5{
+    color: #FFFFFF;
+}
+
+#reviews .card:hover .h-line{
+    background-color: #FFFFFF;
+}
+.h-line {
+    width: 60%;
+    height: 1px;
+    background-color: black;
+    margin: 30px 0;
+}
+.bg-white{
+    background-color: #FFFFFF;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1.5px solid #1f2544;
+    border-radius: 4px;
+    outline: none;
+    background: transparent;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #1f2544;
+    opacity: 0.8;
+}
+
+.contact-form textarea {
+    min-height: 140px;
+    resize: none;
+}

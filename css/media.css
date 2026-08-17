@@ -1,0 +1,50 @@
+@media all and (max-width: 480px){
+    body{
+        font-size: 14px;
+    }
+    .row{
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+    .col{
+        padding: 0;
+        width: 100%;
+    }
+    header .row{
+        flex-direction: row;
+    }
+    header .menu{
+        display: none;
+    }
+    .extra-bold,
+    .regular{
+        font-size: 28px;
+        line-height: 36px;
+    }
+    .title-2{
+        font-size: 22px;
+    }
+    #skills .skill{
+        width: 45%;
+    }
+    #reviews .row{
+        flex-direction: column;
+    }
+    #reviews .col{
+        padding: 0;
+    }
+    #form .row{
+        flex-direction: column;
+    }
+    #experience .card,
+    #projects .card{
+        padding: 15px 20px;
+    }
+    #experience .date{
+        font-size: 12px;
+    }
+    .contact-form{
+        max-width: 100%;
+    }
+
+}
